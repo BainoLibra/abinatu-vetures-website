@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Abinatu Ventures | Loan management",
-  description: "A clearer view of your lending portfolio, repayments, and clients."
+  title: "Abinatu Ventures | Fair Solutions. Lasting Results.",
+  description: "Abinatu Ventures offers flexible loans, personal debt and rent arrears recovery, and financial consulting."
 };
 
 export default function RootLayout({
