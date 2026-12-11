@@ -2,10 +2,9 @@ import {
   ArrowRight,
   ArrowUpRight,
   BadgeCheck,
-  BriefcaseBusiness,
+  Building2,
   ChartNoAxesCombined,
   Check,
-  Clock3,
   HandCoins,
   Handshake,
   LockKeyhole,
@@ -16,22 +15,22 @@ const services = [
   {
     icon: HandCoins,
     title: "Quick & reliable loans",
-    description: "Practical loan options designed around your needs and circumstances."
+    description: "Loan support with flexible repayment plans. Get in touch to discuss your needs."
   },
   {
-    icon: BriefcaseBusiness,
-    title: "Debt recovery",
-    description: "Professional support to help businesses recover outstanding debts."
+    icon: Handshake,
+    title: "Personal debt recovery",
+    description: "Help recovering personal loans, money lent to friends or family, and unpaid wages."
+  },
+  {
+    icon: Building2,
+    title: "Rent arrears recovery",
+    description: "Support for landlords with rent collection, arrears recovery, and tenant conversations."
   },
   {
     icon: ChartNoAxesCombined,
     title: "Financial consulting",
-    description: "Clear guidance to help you make informed financial decisions."
-  },
-  {
-    icon: Clock3,
-    title: "Flexible repayment plans",
-    description: "Repayment options with room to work for your situation."
+    description: "Practical financial guidance to help you understand your options and plan ahead."
   }
 ];
 
@@ -46,7 +45,7 @@ function Brand() {
     <a className="brand" href="#home" aria-label="Abinatu Ventures home">
       <span className="brand-logo">
         <img
-          src="https://res.cloudinary.com/pjcwzufk/image/upload/f_auto,q_auto/WhatsApp_Image_2026-12-07_at_12.11.46_AM"
+          src="https://res.cloudinary.com/pjcwzufk/image/upload/v1796954460/WhatsApp_Image_2026-12-07_at_12.11.48_AM8.jpg"
           alt=""
         />
       </span>
@@ -80,8 +79,8 @@ export default function Home() {
             <div className="eyebrow"><span /> Your financial partner</div>
             <h1>Fair solutions.<br /><span>Lasting results.</span></h1>
             <p className="hero-description">
-              From flexible loans to professional debt recovery, Abinatu Ventures
-              helps people and businesses move forward with confidence.
+              From flexible loans to discreet recovery of personal debts and rent
+              arrears, Abinatu Ventures helps people and businesses move forward.
             </p>
             <div className="hero-actions">
               <a className="button button-primary" href="#services">Explore our services <ArrowRight size={17} /></a>
@@ -89,7 +88,7 @@ export default function Home() {
             </div>
             <div className="hero-assurance">
               <span className="assurance-icon"><LockKeyhole size={15} /></span>
-              <span><strong>Confidential &amp; professional</strong><small>Support you can feel good about</small></span>
+              <span><strong>Professional &amp; discreet</strong><small>Respectful support, handled with care</small></span>
             </div>
           </div>
 
@@ -99,7 +98,7 @@ export default function Home() {
             <div className="flyer-frame">
               <img
                 src="https://res.cloudinary.com/pjcwzufk/image/upload/v1796954431/WhatsApp_Image_2026-12-07_at_12.11.47_AM3.jpg"
-                alt="Abinatu Ventures services: loans, debt recovery, financial consulting and flexible repayment plans"
+                alt="Abinatu Ventures advert for loans, debt recovery, financial consulting and flexible repayment plans"
               />
             </div>
             <div className="visual-note">
@@ -118,7 +117,7 @@ export default function Home() {
             <div className="eyebrow"><span /> WHAT WE DO</div>
             <h2>Support for your<br /><span>financial next step.</span></h2>
           </div>
-          <p>Whether you&apos;re looking for funding, guidance, or a more effective way to recover debt, we&apos;re ready to help.</p>
+          <p>Explore loan support, financial guidance, or help recovering money owed to you or rent owed to your property.</p>
         </div>
         <div className="services-grid">
           {services.map(({ icon: Icon, title, description }, index) => (
@@ -164,9 +163,13 @@ export default function Home() {
           <div className="contact-copy">
             <div className="eyebrow"><span /> LET&apos;S MOVE FORWARD</div>
             <h2>Tell us what you need.</h2>
-            <p>Talk to our team about loans, debt recovery, or financial consulting.</p>
+            <p>Call or email us about loans, personal debt recovery, rent arrears, or financial consulting.</p>
           </div>
-          <a className="button button-primary contact-button" href="#home">Back to top <ArrowUpRight size={17} /></a>
+          <div className="contact-actions">
+          <a className="contact-detail" href="tel:+256769406878">0769 406878</a>
+          <a className="contact-detail" href="tel:+256704573210">0704 573210</a>
+          <a className="button button-primary contact-button" href="mailto:abinatuventures@gmail.com">Email our team <ArrowUpRight size={17} /></a>
+          </div>
         </div>
       </section>
 
@@ -174,6 +177,7 @@ export default function Home() {
         <div className="footer-inner">
           <Brand />
           <p>Fair solutions. Lasting results.</p>
+          <a className="footer-email" href="mailto:abinatuventures@gmail.com">abinatuventures@gmail.com</a>
           <small>© {new Date().getFullYear()} Abinatu Ventures. All rights reserved.</small>
         </div>
       </footer>
