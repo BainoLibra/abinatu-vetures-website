@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to view the dashboard. Use `npm run build` to create a production build and `npm start` to serve it.
+Open [http://localhost:3000](http://localhost:3000) to view the website. Use `npm run build` to create a production build and `npm start` to serve it.
 
 ## Website features
 
